@@ -32,15 +32,12 @@ OpenStackClient
 ---------------
 
 OpenStackClient provides
-`the basic network commands <https://docs.openstack.org/python-openstackclient/latest/cli/command-list.html>`__
-and python-neutronclient provides :doc:`extensions <osc_plugins>`
-(aka OSC plugins) for advanced networking services.
+`the Network commands <https://docs.openstack.org/python-openstackclient/latest/cli/command-list.html>`__.
 
 .. toctree::
    :maxdepth: 1
 
-   Basic network commands <https://docs.openstack.org/python-openstackclient/latest/cli/command-list.html>
-   Network commands for advanced networking services <osc_plugins>
+   Network commands <https://docs.openstack.org/python-openstackclient/latest/cli/command-list.html>
    Mapping Guide from neutron CLI <https://docs.openstack.org/python-openstackclient/latest/cli/decoder.html#neutron-cli>
 
 neutron CLI
@@ -49,7 +46,6 @@ neutron CLI
 .. warning::
 
    neutron CLI is removed. Use openstack CLI instead. See `openstack CLI command list
-   <https://docs.openstack.org/python-openstackclient/latest/cli/command-list.html>`__
-   and :doc:`its extensions for advanced networking services <osc_plugins>`.
+   <https://docs.openstack.org/python-openstackclient/latest/cli/command-list.html>`__.
    The command mapping from neutron CLI to openstack CLI is available
    `here <https://docs.openstack.org/python-openstackclient/latest/cli/decoder.html#neutron-cli>`__.
